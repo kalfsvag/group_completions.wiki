@@ -1,1 +1,1 @@
-Welcome to the approaching_BPQ wiki!
+Index of documentation [https://kalfsvag.github.io/approaching_BPQ/](https://kalfsvag.github.io/approaching_BPQ/)
