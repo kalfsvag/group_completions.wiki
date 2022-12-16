@@ -1,1 +1,1 @@
-Index of documentation [https://kalfsvag.github.io/approaching_BPQ/](https://kalfsvag.github.io/approaching_BPQ/)
+Index of documentation [https://kalfsvag.github.io/group_completions/](https://kalfsvag.github.io/group_completions/)
